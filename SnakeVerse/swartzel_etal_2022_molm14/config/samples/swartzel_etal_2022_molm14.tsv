@@ -1,4 +1,4 @@
-# SnakeVerse NR-seq sample sheet for swartzel_etal_2022_molm14 (Takara SMARTer Stranded Total RNA-Seq v2 Pico Input TimeLapse-seq (2x101 bp PE, reverse; 3-nt TSO on R2 5' / R1 3'))
+# SnakeVerse NR-seq sample sheet for swartzel_etal_2022_molm14 (Takara SMARTer Stranded Total RNA-Seq v2 Pico Input TimeLapse-seq (2x101 bp PE, reverse; 3-nt TSO + symmetric 3-bp end hardclip))
 sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
 SRR19981802	run1			MOLM14_UT_unlab	1	reverse	negative_control	SRR19981802	paired
 SRR19981801	run1			MOLM14_JCS1	1	reverse	treated	SRR19981801	paired

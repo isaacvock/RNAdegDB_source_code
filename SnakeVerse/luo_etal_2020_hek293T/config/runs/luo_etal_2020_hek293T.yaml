@@ -1,5 +1,5 @@
 # Optimized SnakeVerse NR-seq run configuration for luo_etal_2020_hek293T.
-# Protocol: Takara SMARTer Stranded Total RNA-Seq v2 Pico Input TimeLapse-seq (2x101/151 bp PE, reverse; 3-nt TSO on R2 5' / R1 3')
+# Protocol: Takara SMARTer Stranded Total RNA-Seq v2 Pico Input TimeLapse-seq (2x101/151 bp PE, reverse; 3-nt TSO + symmetric 3-bp end hardclip)
 # Source legacy config: fastq2EZbakR_configs/luo_etal_2020_hek293T.yaml
 schema_version: 2
 
@@ -60,7 +60,7 @@ modules:
         outFilterMatchNminOverLread: 0.4
         twopassMode: Basic
         outSJfilterCountTotalMin: "10 3 3 3"
-        outSAMattributes: "NH HI AS NM MD nM jI jM"
+        outSAMattributes: "NH HI AS NM MD nM"
 
   mark_duplicates:
     enabled: false
@@ -125,7 +125,7 @@ modules:
       exons: true
       tec: true
       exonic_bins: false
-      junctions: true
+      junctions: false
       three_prime_utr: false
       transcripts: false
     tec:
@@ -166,7 +166,7 @@ modules:
       arrow: true
       cB: true
       cUP: false
-    max_duckdb_memory: 8GB
+    max_duckdb_memory: 48GB
 
   site_mutation_counts:
     enabled: false
@@ -175,9 +175,9 @@ modules:
 
   mutation_tracks:
     enabled: true
-    format: tdf
-    emit_igv_session: false
-    igv_genome: ""
+    format: both
+    emit_igv_session: true
+    igv_genome: "hg38"
     normalize: true
     use_exons_only: true
     spikein_prefix: ""

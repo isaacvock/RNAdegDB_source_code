@@ -1,4 +1,4 @@
-# SnakeVerse NR-seq sample sheet for schofield_etal_2018_k562 (Clontech SMARTer Stranded Total RNA-Seq v1 Pico Input TimeLapse-seq (2x151 bp PE, forward; 3-nt TSO on R1 5' / R2 3'))
+# SnakeVerse NR-seq sample sheet for schofield_etal_2018_k562 (Clontech SMARTer Stranded Total RNA-Seq v1 Pico Input TimeLapse-seq (2x151 bp PE, forward; 3-nt TSO + symmetric 3-bp end hardclip))
 sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
 SRR6262128	run1			JS170713	1	forward	treated	SRR6262128	paired
 SRR6262127	run1			JS170704	1	forward	negative_control	SRR6262127	paired

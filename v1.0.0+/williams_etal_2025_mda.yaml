@@ -81,7 +81,7 @@ features:
     exons: True
     tec: True
     exonic_bins: False
-    junctions: True
+    junctions: False
     threeputr: False
     eej: False
     eij: False
@@ -101,7 +101,7 @@ mut_tracks: "TC"
 
 
 ### How much memory can the merge features and muts step use?
-max_merge_mem: "8G"
+max_merge_mem: "48G"
 
 
 ### Track normalization parameters
@@ -141,10 +141,10 @@ mutpos: False
 make_tracks: True
 
 # Format for mutation-stratified sequencing tracks ("tdf", "bigwig", or "both")
-track_format: "tdf"
+track_format: "both"
 
 # Optional IGV genome identifier written to results/tracks/bigwig/igv_session.xml
-igv_genome: ""
+igv_genome: "hg38"
 
 # Use RSEM to quantify transcript isoform abundances?
 run_rsem: True
@@ -178,7 +178,7 @@ fc_eij_extra: "-M"
 
 ##### FASTP PARAMETERS #####
 fastp_adapters: "--detect_adapter_for_pe --adapter_sequence AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter_sequence_r2 AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT"
-fastp_parameters: "--trim_poly_g --trim_poly_x --cut_mean_quality 20 --trim_front1 3 --trim_front2 3 --cut_front --cut_tail -l 25"
+fastp_parameters: "--trim_poly_g --trim_poly_x --cut_mean_quality 20 --trim_front1 3 --trim_tail1 3 --trim_front2 3 --trim_tail2 3 --cut_front --cut_tail -l 25"
 
 
 ##### FASTQC PARAMETERS #####
@@ -187,7 +187,7 @@ fastqc_params: ""
 
 ##### STAR PARAMETERS #####
 star_index_params: "--sjdbOverhang 149"
-star_sam_tags: ["NH", "HI", "AS", "NM", "MD", "nM", "jI", "jM"]
+star_sam_tags: ["NH", "HI", "AS", "NM", "MD", "nM"]
 star_align_params: "--outFilterMultimapNmax 1 --alignEndsType EndToEnd --outFilterMismatchNmax 20 --outFilterScoreMinOverLread 0.4 --outFilterMatchNminOverLread 0.4 --outFilterType BySJout --twopassMode Basic --outSJfilterCountTotalMin 10 3 3 3"
 
 

@@ -9,4 +9,4 @@ params:
   cut_tail: true
   cut_right: false
 
-extra: "--trim_poly_g --trim_poly_x --cut_mean_quality 20 --trim_front1 3 --trim_tail1 3 --trim_front2 3"
+extra: "--trim_poly_g --trim_poly_x --cut_mean_quality 20 --trim_front1 3 --trim_tail1 3 --trim_front2 3 --trim_tail2 3"

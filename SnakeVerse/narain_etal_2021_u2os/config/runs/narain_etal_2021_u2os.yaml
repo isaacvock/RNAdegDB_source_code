@@ -168,7 +168,7 @@ modules:
       arrow: true
       cB: true
       cUP: false
-    max_duckdb_memory: 8GB
+    max_duckdb_memory: 48GB
 
   site_mutation_counts:
     enabled: false
@@ -177,9 +177,9 @@ modules:
 
   mutation_tracks:
     enabled: true
-    format: tdf
-    emit_igv_session: false
-    igv_genome: ""
+    format: both
+    emit_igv_session: true
+    igv_genome: "hg38"
     normalize: true
     use_exons_only: true
     spikein_prefix: "ERCC"

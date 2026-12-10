@@ -19,7 +19,7 @@ params:
     alignSJoverhangMin: 8
     alignSJDBoverhangMin: 1
     alignEndsType: EndToEnd
-    outSAMattributes: "NH HI AS NM MD nM jI jM"
+    outSAMattributes: "NH HI AS NM MD nM"
     quantMode: "GeneCounts TranscriptomeSAM"
 
 extra:

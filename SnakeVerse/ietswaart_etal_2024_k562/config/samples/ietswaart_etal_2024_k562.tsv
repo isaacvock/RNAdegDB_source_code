@@ -1,4 +1,4 @@
-# SnakeVerse NR-seq sample sheet for ietswaart_etal_2024_k562 (Takara SMARTer Stranded Total RNA HI Mammalian TimeLapse-seq (2x151 bp PE, forward; 3-nt TSO on R1 5' / R2 3'))
+# SnakeVerse NR-seq sample sheet for ietswaart_etal_2024_k562 (Takara SMARTer Stranded Total RNA HI Mammalian TimeLapse-seq (2x151 bp PE, forward; 3-nt TSO + symmetric 3-bp end hardclip))
 sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
 SRR20080264	run1			K562_total_WT_0min	1	forward	negative_control	SRR20080264	paired
 SRR20080263	run1			K562_total_WT_15min	1	forward	treated	SRR20080263	paired

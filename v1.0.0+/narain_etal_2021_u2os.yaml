@@ -106,7 +106,7 @@ mut_tracks: "TC"
 
 
 ### How much memory can the merge features and muts step use?
-max_merge_mem: "8G"
+max_merge_mem: "48G"
 
 
 ### Track normalization parameters
@@ -146,10 +146,10 @@ mutpos: False
 make_tracks: True
 
 # Format for mutation-stratified sequencing tracks ("tdf", "bigwig", or "both")
-track_format: "tdf"
+track_format: "both"
 
 # Optional IGV genome identifier written to results/tracks/bigwig/igv_session.xml
-igv_genome: ""
+igv_genome: "hg38"
 
 # Use RSEM to quantify transcript isoform abundances?
 run_rsem: False
@@ -183,7 +183,7 @@ fc_eij_extra: "-M"
 
 ##### FASTP PARAMETERS #####
 fastp_adapters: "-a AGATCGGAAGAGCACACGTCTGAACTCCAGTCA"
-fastp_parameters: "--trim_poly_g --trim_poly_x --cut_mean_quality 20 --trim_front1 2 --cut_front --cut_tail -l 25"
+fastp_parameters: "--trim_poly_g --trim_poly_x --cut_mean_quality 20 --trim_front1 2 --trim_tail1 3 --cut_front --cut_tail -l 25"
 
 
 ##### FASTQC PARAMETERS #####
