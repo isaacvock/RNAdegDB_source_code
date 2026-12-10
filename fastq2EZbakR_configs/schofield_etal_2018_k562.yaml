@@ -90,7 +90,7 @@ indices: /home/iwv2/project/indices/star_refseq_strict
   # yes means that read 1 represents 5' to 3' sequence of original RNA
   # no means unstranded
   # Used by featureCounts, though terminology comes from HTSeq
-strandedness: "reverse"
+strandedness: "forward"
 
 
 # Features to assign reads to
