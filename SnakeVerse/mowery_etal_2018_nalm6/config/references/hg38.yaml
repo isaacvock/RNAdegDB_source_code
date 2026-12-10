@@ -3,13 +3,13 @@ reference:
   name: hg38
   genome_build: hg38
   fasta: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38.fa"
-  gtf: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/MANE_SELECT.GRCh38.v1.4.refseq.gtf"
+  gtf: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38_Strict.gtf"
   chrom_sizes:
   blacklist:
   tss_bed:
   indexes:
     bowtie2:
-    star: "/oak/stanford/groups/akundaje/isvock/indices/star_mane_select"
+    star: "/oak/stanford/groups/akundaje/isvock/indices/star_hg38_strict"
     bwa_mem2:
     hisat3n:
   effective_genome_size: 2913022398

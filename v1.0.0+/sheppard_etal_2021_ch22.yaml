@@ -46,7 +46,7 @@ control_samples: []
 PE: False
 
 genome: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38_ercc92.fa"
-annotation: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/MANE_SELECT.GRCh38.v1.4.refseq_ercc92.gtf"
+annotation: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38_Strict_ERCC92.gtf"
 
 # Which aligner to use?
   # Options are:
@@ -67,7 +67,7 @@ aligner: "star"
   # If you aren't providing this, directory must not exist at the time
   # you launch the pipeline with `snakemake ...`, or else Snakemake won't
   # know to create it.
-indices: /oak/stanford/groups/akundaje/isvock/indices/star_mane_select_ercc92
+indices: /oak/stanford/groups/akundaje/isvock/indices/star_hg38_strict_ercc92
 
 
 # Strandedness

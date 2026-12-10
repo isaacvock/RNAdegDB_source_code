@@ -13,7 +13,7 @@ project:
 
 assay: nrseq
 samples: config/samples/williams_etal_2025_mda.tsv
-reference: config/references/hg38_ercc92_dm6.yaml
+reference: config/references/hg38_ercc92_dm.yaml
 results_dir: results/williams_etal_2025_mda
 
 preprocessing:
