@@ -1,0 +1,27 @@
+tool: star
+version: "2.7.11b"
+
+params:
+  index:
+    sjdbOverhang: 149
+    genomeSAindexNbases:
+  align:
+    readFilesCommand: zcat
+    outSAMtype: "BAM SortedByCoordinate"
+    outFilterMultimapNmax: 1
+    outFilterMismatchNmax: 20
+    outFilterMismatchNoverReadLmax: 0.3
+    outFilterScoreMinOverLread: 0.4
+    outFilterMatchNminOverLread: 0.4
+    outFilterType: BySJout
+    twopassMode: Basic
+    outSJfilterCountTotalMin: "10 3 3 3"
+    alignSJoverhangMin: 8
+    alignSJDBoverhangMin: 1
+    alignEndsType: EndToEnd
+    outSAMattributes: "NH HI AS NM MD nM jI jM"
+    quantMode: "GeneCounts TranscriptomeSAM"
+
+extra:
+  index: ""
+  align: ""

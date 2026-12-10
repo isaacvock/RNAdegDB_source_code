@@ -1,0 +1,20 @@
+# SnakeVerse NR-seq sample sheet for zuckerman_etal_2020_mcf7 (Lexogen SENSE mRNA-Seq (full-length random-primed starter/stopper) cytoplasmic SLAM-seq (~150 bp SE, reverse))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR10316940	run1			siNT_0hr_no4sU_cyt	1	reverse	negative_control	SRR10316940	single
+SRR10316941	run1			siNT_0hr_no4sU_cyt	2	reverse	treated	SRR10316941	single
+SRR10316942	run1			siNT_2hr_4sU_cyt	1	reverse	treated	SRR10316942	single
+SRR10316943	run1			siNT_2hr_4sU_cyt	2	reverse	treated	SRR10316943	single
+SRR10316944	run1			siNT_4hr_4sU_cyt	1	reverse	treated	SRR10316944	single
+SRR10316945	run1			siNT_4hr_4sU_cyt	2	reverse	treated	SRR10316945	single
+SRR10316946	run1			siNT_8hr_4sU_cyt	1	reverse	treated	SRR10316946	single
+SRR10316947	run1			siNT_8hr_4sU_cyt	2	reverse	treated	SRR10316947	single
+SRR10316948	run1			siNT_8hr_4sU_cyt	2_2	reverse	treated	SRR10316948	single
+SRR10316949	run1			siNXF1_0hr_no4sU_cyt	1	reverse	negative_control	SRR10316949	single
+SRR10316950	run1			siNXF1_0hr_no4sU_cyt	2	reverse	treated	SRR10316950	single
+SRR10316951	run1			siNXF1_2hr_4sU_cyt	1	reverse	treated	SRR10316951	single
+SRR10316952	run1			siNXF1_2hr_4sU_cyt	2	reverse	treated	SRR10316952	single
+SRR10316953	run1			siNXF1_4hr_4sU_cyt	1	reverse	treated	SRR10316953	single
+SRR10316954	run1			siNXF1_4hr_4sU_cyt	2	reverse	treated	SRR10316954	single
+SRR10316955	run1			siNXF1_8hr_4sU_cyt	1	reverse	treated	SRR10316955	single
+SRR10316956	run1			siNXF1_8hr_4sU_cyt	2	reverse	treated	SRR10316956	single
+SRR10316957	run1			siNXF1_8hr_4sU_cyt	2_2	reverse	treated	SRR10316957	single

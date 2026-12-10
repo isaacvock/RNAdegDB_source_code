@@ -1,0 +1,10 @@
+# SnakeVerse NR-seq sample sheet for mowery_etal_2018_nalm6 (Illumina TruSeq Stranded mRNA SLAM-seq (2x75 bp PE, reverse; no -s4U controls -> +s4U SNP calling on 3 highest-depth WT/MUT samples))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR7993821	run1			NALM6_HMGN_MUT_DOX	1	reverse	treated	SRR7993821	paired
+SRR7993822	run1			NALM6_HMGN_MUT_DOX	2	reverse	treated	SRR7993822	paired
+SRR7993823	run1			NALM6_HMGN_WT_CTL	1	reverse	treated	SRR7993823	paired
+SRR7993824	run1			NALM6_HMGN_WT_CTL	2	reverse	treated	SRR7993824	paired
+SRR7993825	run1			NALM6_HMGN_WT_CTL	3	reverse	treated	SRR7993825	paired
+SRR7993826	run1			NALM6_HMGN_WT_DOX	1	reverse	treated	SRR7993826	paired
+SRR7993827	run1			NALM6_HMGN_WT_DOX	2	reverse	treated	SRR7993827	paired
+SRR7993828	run1			NALM6_HMGN_WT_DOX	3	reverse	treated	SRR7993828	paired

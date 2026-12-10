@@ -1,0 +1,5 @@
+# Active SnakeVerse run pointer for schofield_etal_2018_k562.
+# Run from this dataset folder with:
+#   snakemake --snakefile /path/to/SnakeVerse/workflow/Snakefile -d /path/to/SnakeVerse/schofield_etal_2018_k562 --configfile config/config.yaml --use-conda --cores 20
+# Or copy config/* into a SnakeVerse checkout and run `python config/bin/ngsflow.py validate`.
+run_config: config/runs/schofield_etal_2018_k562.yaml

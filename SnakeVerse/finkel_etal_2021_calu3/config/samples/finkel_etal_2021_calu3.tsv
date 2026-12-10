@@ -1,0 +1,14 @@
+# SnakeVerse NR-seq sample sheet for finkel_etal_2021_calu3 (Direct T4-ligated directional mRNA SLAM-seq (2x51 bp PE, forward))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR13573504	run1			uninf_no4sU	1	forward	negative_control	SRR13573504	paired
+SRR13573505	run1			uninf_1h_4sU	1	forward	treated	SRR13573505	paired
+SRR13573506	run1			uninf_2h_4sU	1	forward	treated	SRR13573506	paired
+SRR13573507	run1			uninf_2h_4sU	2	forward	treated	SRR13573507	paired
+SRR13573508	run1			uninf_3h_4sU	1	forward	treated	SRR13573508	paired
+SRR13573509	run1			uninf_4h_4sU	1	forward	treated	SRR13573509	paired
+SRR13573510	run1			inf_no4sU	1	forward	treated	SRR13573510	paired
+SRR13573511	run1			inf_4hpi_1h_4sU	1	forward	treated	SRR13573511	paired
+SRR13573512	run1			inf_5hpi_2h_4sU	1	forward	treated	SRR13573512	paired
+SRR13573513	run1			inf_5hpi_2h_4sU	2	forward	treated	SRR13573513	paired
+SRR13573514	run1			inf_6hpi_3h_4sU	1	forward	treated	SRR13573514	paired
+SRR13573515	run1			inf_7hpi_4h_4sU	1	forward	treated	SRR13573515	paired

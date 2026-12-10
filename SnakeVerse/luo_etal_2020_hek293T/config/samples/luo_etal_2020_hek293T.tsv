@@ -1,0 +1,14 @@
+# SnakeVerse NR-seq sample sheet for luo_etal_2020_hek293T (Takara SMARTer Stranded Total RNA-Seq v2 Pico Input TimeLapse-seq (2x101/151 bp PE, reverse; 3-nt TSO on R2 5' / R1 3'))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR10887642	run1			JS181101	1	reverse	treated	SRR10887642	paired
+SRR10887643	run1			JS181102	1	reverse	treated	SRR10887643	paired
+SRR10887644	run1			JS181107	1	reverse	treated	SRR10887644	paired
+SRR10887645	run1			JS181108	1	reverse	treated	SRR10887645	paired
+SRR10887646	run1			JS181113	1	reverse	negative_control	SRR10887646	paired
+SRR10887647	run1			JS181114	1	reverse	negative_control	SRR10887647	paired
+SRR10887648	run1			JS1902_01	1	reverse	treated	SRR10887648	paired
+SRR10887649	run1			JS1902_02	1	reverse	treated	SRR10887649	paired
+SRR10887650	run1			JS1902_03	1	reverse	treated	SRR10887650	paired
+SRR10887651	run1			JS1902_04	1	reverse	treated	SRR10887651	paired
+SRR10887652	run1			JS1902_05	1	reverse	treated	SRR10887652	paired
+SRR10887653	run1			JS1902_06	1	reverse	treated	SRR10887653	paired

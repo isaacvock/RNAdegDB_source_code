@@ -1,0 +1,8 @@
+tool: featurecounts
+version: "subread"
+
+params:
+  minimum_overlap:
+  non_overlap:
+
+extra: ""

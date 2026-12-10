@@ -1,0 +1,12 @@
+tool: fastp
+version: "0.23"
+
+params:
+  qualified_quality_phred:
+  length_required: 20
+  unqualified_percent_limit: 40
+  cut_front: true
+  cut_tail: true
+  cut_right: false
+
+extra: "--trim_poly_g --trim_poly_x --cut_mean_quality 20"

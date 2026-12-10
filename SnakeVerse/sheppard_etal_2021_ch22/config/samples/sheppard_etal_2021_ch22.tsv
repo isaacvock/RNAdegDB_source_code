@@ -1,0 +1,8 @@
+# SnakeVerse NR-seq sample sheet for sheppard_etal_2021_ch22 (Lexogen QuantSeq 3' mRNA-Seq FWD + ERCC92 SLAM-seq (75 bp SE, forward; no -s4U QuantSeq controls -> +s4U SNP calling on 3 deepest samples))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR12168632	run1			CH22_PARENTAL_DMSO_8H	1	forward	treated	SRR12168632	single
+SRR12168633	run1			CH22_PARENTAL_DMSO_8H	2	forward	treated	SRR12168633	single
+SRR12168634	run1			CH22_PARENTAL_DMSO_8H	3	forward	treated	SRR12168634	single
+SRR12168635	run1			CH22_PARENTAL_THZ1_8H	1	forward	treated	SRR12168635	single
+SRR12168636	run1			CH22_PARENTAL_THZ1_8H	2	forward	treated	SRR12168636	single
+SRR12168637	run1			CH22_PARENTAL_THZ1_8H	3	forward	treated	SRR12168637	single

@@ -1,0 +1,10 @@
+tool: sra_tools
+version: "3"
+
+params:
+  fasterq_dump:
+    progress: false
+    include_technical: false
+
+extra:
+  fasterq_dump: "--skip-technical"

@@ -1,0 +1,5 @@
+# Active SnakeVerse run pointer for harada_etal_2022_mv411.
+# Run from this dataset folder with:
+#   snakemake --snakefile /path/to/SnakeVerse/workflow/Snakefile -d /path/to/SnakeVerse/harada_etal_2022_mv411 --configfile config/config.yaml --use-conda --cores 20
+# Or copy config/* into a SnakeVerse checkout and run `python config/bin/ngsflow.py validate`.
+run_config: config/runs/harada_etal_2022_mv411.yaml

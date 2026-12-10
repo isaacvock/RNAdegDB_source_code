@@ -1,0 +1,5 @@
+# Active SnakeVerse run pointer for luo_etal_2020_hek293T.
+# Run from this dataset folder with:
+#   snakemake --snakefile /path/to/SnakeVerse/workflow/Snakefile -d /path/to/SnakeVerse/luo_etal_2020_hek293T --configfile config/config.yaml --use-conda --cores 20
+# Or copy config/* into a SnakeVerse checkout and run `python config/bin/ngsflow.py validate`.
+run_config: config/runs/luo_etal_2020_hek293T.yaml

@@ -1,0 +1,8 @@
+# SnakeVerse NR-seq sample sheet for thiecke_etal_2020_hela (Lexogen QuantSeq 3' mRNA-Seq FWD SLAM-seq (100 bp SE, forward; no -s4U controls -> +s4U SNP calling on 3 deepest samples))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR11142916	run1			SCC1_control	1	forward	treated	SRR11142916	single
+SRR11142918	run1			SCC1_control	2	forward	treated	SRR11142918	single
+SRR11142920	run1			SCC1_control	3	forward	treated	SRR11142920	single
+SRR11142922	run1			SCC1_depleted	1	forward	treated	SRR11142922	single
+SRR11142924	run1			SCC1_depleted	2	forward	treated	SRR11142924	single
+SRR11142926	run1			SCC1_depleted	3	forward	treated	SRR11142926	single

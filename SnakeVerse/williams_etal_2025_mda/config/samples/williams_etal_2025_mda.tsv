@@ -1,0 +1,11 @@
+# SnakeVerse NR-seq sample sheet for williams_etal_2025_mda (NEBNext Ultra II poly(A) Stranded SLAM-seq + ERCC92 & Drosophila S2 spike-ins (2x150 bp PE, reverse; +s4U SNP calling across Tot/Nuc/Cyt))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR31699597	run1			DMSO_Tot	2	reverse	treated	SRR31699597	paired
+SRR31699594	run1			DMSO_Tot	3	reverse	treated	SRR31699594	paired
+SRR31699592	run1			DMSO_Nuc	2	reverse	treated	SRR31699592	paired
+SRR31699596	run1			DMSO_Nuc	3	reverse	treated	SRR31699596	paired
+SRR31699590	run1			DMSO_Cyt	2	reverse	treated	SRR31699590	paired
+SRR31699588	run1			DMSO_Cyt	3	reverse	treated	SRR31699588	paired
+SRR31699605	run1			DMSO_Tot	1	reverse	treated	SRR31699605	paired
+SRR31699601	run1			DMSO_Nuc	1	reverse	treated	SRR31699601	paired
+SRR31699599	run1			DMSO_Cyt	1	reverse	treated	SRR31699599	paired

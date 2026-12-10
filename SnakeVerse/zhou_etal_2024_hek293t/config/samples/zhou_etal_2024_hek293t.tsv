@@ -1,0 +1,20 @@
+# SnakeVerse NR-seq sample sheet for zhou_etal_2024_hek293t (Lexogen QuantSeq 3' mRNA-Seq V2 FWD (non-UMI) SLAM-seq (114 bp SE, forward))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR30007027	run1			DMSO_no4SU	1	forward	negative_control	SRR30007027	single
+SRR30007026	run1			DMSO_no4SU	2	forward	negative_control	SRR30007026	single
+SRR30007025	run1			DMSO_no4SU	3	forward	negative_control	SRR30007025	single
+SRR30007024	run1			STM2457_no4SU	1	forward	treated	SRR30007024	single
+SRR30007023	run1			STM2457_no4SU	2	forward	treated	SRR30007023	single
+SRR30007022	run1			STM2457_no4SU	3	forward	treated	SRR30007022	single
+SRR30007021	run1			DMSO_90mins	1	forward	treated	SRR30007021	single
+SRR30007020	run1			DMSO_90mins	2	forward	treated	SRR30007020	single
+SRR30007019	run1			DMSO_90mins	3	forward	treated	SRR30007019	single
+SRR30007018	run1			STM2457_90mins	1	forward	treated	SRR30007018	single
+SRR30007017	run1			STM2457_90mins	2	forward	treated	SRR30007017	single
+SRR30007016	run1			STM2457_90mins	3	forward	treated	SRR30007016	single
+SRR30007015	run1			DMSO_180mins	1	forward	treated	SRR30007015	single
+SRR30007014	run1			DMSO_180mins	2	forward	treated	SRR30007014	single
+SRR30007013	run1			DMSO_180mins	3	forward	treated	SRR30007013	single
+SRR30007012	run1			STM2457_180mins	1	forward	treated	SRR30007012	single
+SRR30007011	run1			STM2457_180mins	2	forward	treated	SRR30007011	single
+SRR30007010	run1			STM2457_180mins	3	forward	treated	SRR30007010	single

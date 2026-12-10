@@ -1,0 +1,5 @@
+# Active SnakeVerse run pointer for narain_etal_2021_u2os.
+# Run from this dataset folder with:
+#   snakemake --snakefile /path/to/SnakeVerse/workflow/Snakefile -d /path/to/SnakeVerse/narain_etal_2021_u2os --configfile config/config.yaml --use-conda --cores 20
+# Or copy config/* into a SnakeVerse checkout and run `python config/bin/ngsflow.py validate`.
+run_config: config/runs/narain_etal_2021_u2os.yaml

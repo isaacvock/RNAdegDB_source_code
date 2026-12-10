@@ -1,0 +1,26 @@
+# SnakeVerse NR-seq sample sheet for narain_etal_2021_u2os (Lexogen QuantSeq 3' mRNA-Seq FWD + inline 6-nt UMI + 4-nt TATA spacer (NNNNNNXXXX) + ERCC92 SLAM-seq (75 bp SE, forward))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR13159426	run1			Control_4sU_0h	1	forward	negative_control	SRR13159426	single
+SRR13159427	run1			Control_4sU_0h	2	forward	treated	SRR13159427	single
+SRR13159428	run1			Control_4sU_0h	3	forward	treated	SRR13159428	single
+SRR13159429	run1			Auxin_4sU_0h	1	forward	negative_control	SRR13159429	single
+SRR13159430	run1			Auxin_4sU_0h	2	forward	treated	SRR13159430	single
+SRR13159431	run1			Auxin_4sU_0h	3	forward	treated	SRR13159431	single
+SRR13159432	run1			Control_4sU_1h	1	forward	treated	SRR13159432	single
+SRR13159433	run1			Control_4sU_1h	2	forward	treated	SRR13159433	single
+SRR13159434	run1			Control_4sU_1h	3	forward	treated	SRR13159434	single
+SRR13159435	run1			Auxin_4sU_1h	1	forward	treated	SRR13159435	single
+SRR13159436	run1			Auxin_4sU_1h	2	forward	treated	SRR13159436	single
+SRR13159437	run1			Auxin_4sU_1h	3	forward	treated	SRR13159437	single
+SRR13159438	run1			Control_4sU_2h	1	forward	treated	SRR13159438	single
+SRR13159439	run1			Control_4sU_2h	2	forward	treated	SRR13159439	single
+SRR13159440	run1			Control_4sU_2h	3	forward	treated	SRR13159440	single
+SRR13159441	run1			Auxin_4sU_2h	1	forward	treated	SRR13159441	single
+SRR13159442	run1			Auxin_4sU_2h	2	forward	treated	SRR13159442	single
+SRR13159443	run1			Auxin_4sU_2h	3	forward	treated	SRR13159443	single
+SRR13159444	run1			Control_4sU_4h	1	forward	treated	SRR13159444	single
+SRR13159445	run1			Control_4sU_4h	2	forward	treated	SRR13159445	single
+SRR13159446	run1			Control_4sU_4h	3	forward	treated	SRR13159446	single
+SRR13159447	run1			Auxin_4sU_4h	1	forward	treated	SRR13159447	single
+SRR13159448	run1			Auxin_4sU_4h	2	forward	treated	SRR13159448	single
+SRR13159449	run1			Auxin_4sU_4h	3	forward	treated	SRR13159449	single

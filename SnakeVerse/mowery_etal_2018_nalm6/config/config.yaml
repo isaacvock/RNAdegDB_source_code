@@ -1,0 +1,5 @@
+# Active SnakeVerse run pointer for mowery_etal_2018_nalm6.
+# Run from this dataset folder with:
+#   snakemake --snakefile /path/to/SnakeVerse/workflow/Snakefile -d /path/to/SnakeVerse/mowery_etal_2018_nalm6 --configfile config/config.yaml --use-conda --cores 20
+# Or copy config/* into a SnakeVerse checkout and run `python config/bin/ngsflow.py validate`.
+run_config: config/runs/mowery_etal_2018_nalm6.yaml

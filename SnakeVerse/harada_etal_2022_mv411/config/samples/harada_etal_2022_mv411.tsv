@@ -1,0 +1,8 @@
+# SnakeVerse NR-seq sample sheet for harada_etal_2022_mv411 (Roche KAPA mRNA HyperPrep Strand-Specific SLAM-seq + ERCC92 (2x100 bp PE, reverse))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR15654897	run1			30mn_of_DMSO_with_SLAM-seq	1	reverse	treated	SRR15654897	paired
+SRR15654896	run1			30mn_of_DMSO_with_SLAM-seq	2	reverse	treated	SRR15654896	paired
+SRR15654895	run1			30mn_of_DMSO_with_SLAM-seq	3	reverse	treated	SRR15654895	paired
+SRR15655142	run1			30mn_of_DMSO_with_SLAM-seq	4	reverse	treated	SRR15655142	paired
+SRR15655136	run1			72h_AAVS1_RNP_knockout	1	reverse	negative_control	SRR15655136	paired
+SRR15655135	run1			72h_AAVS1_RNP_knockout	2	reverse	negative_control	SRR15655135	paired

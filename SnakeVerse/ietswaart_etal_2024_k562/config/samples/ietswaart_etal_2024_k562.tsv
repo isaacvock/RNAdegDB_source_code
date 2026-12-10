@@ -1,0 +1,32 @@
+# SnakeVerse NR-seq sample sheet for ietswaart_etal_2024_k562 (Takara SMARTer Stranded Total RNA HI Mammalian TimeLapse-seq (2x151 bp PE, forward; 3-nt TSO on R1 5' / R2 3'))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR20080264	run1			K562_total_WT_0min	1	forward	negative_control	SRR20080264	paired
+SRR20080263	run1			K562_total_WT_15min	1	forward	treated	SRR20080263	paired
+SRR20080262	run1			K562_total_WT_30min	1	forward	treated	SRR20080262	paired
+SRR20080261	run1			K562_total_WT_60min	1	forward	treated	SRR20080261	paired
+SRR20080260	run1			K562_total_WT_120min	1	forward	treated	SRR20080260	paired
+SRR20080287	run1			K562_total_WT_0min	2	forward	treated	SRR20080287	paired
+SRR20080286	run1			K562_total_WT_15min	2	forward	treated	SRR20080286	paired
+SRR20080285	run1			K562_total_WT_30min	2	forward	treated	SRR20080285	paired
+SRR20080284	run1			K562_total_WT_60min	2	forward	treated	SRR20080284	paired
+SRR20080283	run1			K562_total_WT_120min	2	forward	treated	SRR20080283	paired
+SRR20080274	run1			K562_cytoplasm_WT_0min	1	forward	negative_control	SRR20080274	paired
+SRR20080273	run1			K562_cytoplasm_WT_15min	1	forward	treated	SRR20080273	paired
+SRR20080272	run1			K562_cytoplasm_WT_30min	1	forward	treated	SRR20080272	paired
+SRR20080271	run1			K562_cytoplasm_WT_60min	1	forward	treated	SRR20080271	paired
+SRR20080270	run1			K562_cytoplasm_WT_120min	1	forward	treated	SRR20080270	paired
+SRR20080297	run1			K562_cytoplasm_WT_0min	2	forward	treated	SRR20080297	paired
+SRR20080296	run1			K562_cytoplasm_WT_15min	2	forward	treated	SRR20080296	paired
+SRR20080295	run1			K562_cytoplasm_WT_30min	2	forward	treated	SRR20080295	paired
+SRR20080294	run1			K562_cytoplasm_WT_60min	2	forward	treated	SRR20080294	paired
+SRR20080293	run1			K562_cytoplasm_WT_120min	2	forward	treated	SRR20080293	paired
+SRR20080279	run1			K562_nuclear_WT_0min	1	forward	negative_control	SRR20080279	paired
+SRR20080278	run1			K562_nuclear_WT_15min	1	forward	treated	SRR20080278	paired
+SRR20080277	run1			K562_nuclear_WT_30min	1	forward	treated	SRR20080277	paired
+SRR20080276	run1			K562_nuclear_WT_60min	1	forward	treated	SRR20080276	paired
+SRR20080275	run1			K562_nuclear_WT_120min	1	forward	treated	SRR20080275	paired
+SRR20080302	run1			K562_nuclear_WT_0min	2	forward	treated	SRR20080302	paired
+SRR20080301	run1			K562_nuclear_WT_15min	2	forward	treated	SRR20080301	paired
+SRR20080300	run1			K562_nuclear_WT_30min	2	forward	treated	SRR20080300	paired
+SRR20080299	run1			K562_nuclear_WT_60min	2	forward	treated	SRR20080299	paired
+SRR20080298	run1			K562_nuclear_WT_120min	2	forward	treated	SRR20080298	paired
