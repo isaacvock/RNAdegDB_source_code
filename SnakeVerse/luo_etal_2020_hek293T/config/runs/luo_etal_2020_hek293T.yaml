@@ -53,13 +53,11 @@ modules:
       align:
         outFilterMultimapNmax: 1
         alignEndsType: EndToEnd
-        outFilterType: BySJout
-        outFilterMismatchNmax: 20
-        outFilterMismatchNoverReadLmax: 0.3
+        outFilterMismatchNmax: 999
+        outFilterMismatchNoverReadLmax: 0.2
         outFilterScoreMinOverLread: 0.4
         outFilterMatchNminOverLread: 0.4
-        twopassMode: Basic
-        outSJfilterCountTotalMin: "10 3 3 3"
+        seedSearchStartLmax: 30
         outSAMattributes: "NH HI AS NM MD nM"
 
   mark_duplicates:

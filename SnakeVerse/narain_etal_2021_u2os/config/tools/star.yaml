@@ -9,13 +9,11 @@ params:
     readFilesCommand: zcat
     outSAMtype: "BAM SortedByCoordinate"
     outFilterMultimapNmax: 1
-    outFilterMismatchNmax: 20
-    outFilterMismatchNoverReadLmax: 0.3
+    outFilterMismatchNmax: 999
+    outFilterMismatchNoverReadLmax: 0.2
     outFilterScoreMinOverLread: 0.4
     outFilterMatchNminOverLread: 0.4
-    outFilterType: BySJout
-    twopassMode: Basic
-    outSJfilterCountTotalMin: "10 3 3 3"
+    seedSearchStartLmax: 30
     alignSJoverhangMin: 8
     alignSJDBoverhangMin: 1
     alignEndsType: EndToEnd

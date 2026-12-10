@@ -193,7 +193,7 @@ fastqc_params: ""
 ##### STAR PARAMETERS #####
 star_index_params: "--sjdbOverhang 149"
 star_sam_tags: ["NH", "HI", "AS", "NM", "MD", "nM"]
-star_align_params: "--outFilterMultimapNmax 1 --alignEndsType EndToEnd --outFilterMismatchNmax 20 --outFilterScoreMinOverLread 0.4 --outFilterMatchNminOverLread 0.4 --outFilterType BySJout --twopassMode Basic --outSJfilterCountTotalMin 10 3 3 3"
+star_align_params: "--outFilterMultimapNmax 1 --alignEndsType EndToEnd --outFilterMismatchNmax 999 --outFilterMismatchNoverReadLmax 0.2 --outFilterScoreMinOverLread 0.4 --outFilterMatchNminOverLread 0.4 --seedSearchStartLmax 30"
 
 
 ##### MUTATIONAL ANOMALY / SNP CALLING PARAMETERS #####
