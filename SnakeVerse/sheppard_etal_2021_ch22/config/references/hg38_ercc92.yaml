@@ -2,14 +2,14 @@
 reference:
   name: hg38_ercc92
   genome_build: hg38
-  fasta: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38_ercc92.fa"
-  gtf: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38_Strict_ERCC92.gtf"
+  fasta: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/GRCh38.no_alt_ERCC92.fa"
+  gtf: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/gencode.v50.basic.nrseq_strict_ERCC92.gtf"
   chrom_sizes:
   blacklist:
   tss_bed:
   indexes:
     bowtie2:
-    star: "/oak/stanford/groups/akundaje/isvock/indices/star_hg38_strict_ercc92"
+    star: "/oak/stanford/groups/akundaje/isvock/indices/star_GRCh38_v50_ERCC92"
     bwa_mem2:
     hisat3n:
   effective_genome_size: 2913022398

@@ -45,8 +45,8 @@ control_samples: ["SRR10316940", "SRR10316949"]
   # Set to True or False, no double quotes
 PE: False
 
-genome: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38.fa"
-annotation: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38_Strict.gtf"
+genome: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/GRCh38.no_alt.fa"
+annotation: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/gencode.v50.basic.nrseq_strict.gtf"
 
 # Which aligner to use?
   # Options are:
@@ -67,7 +67,7 @@ aligner: "star"
   # If you aren't providing this, directory must not exist at the time
   # you launch the pipeline with `snakemake ...`, or else Snakemake won't
   # know to create it.
-indices: /oak/stanford/groups/akundaje/isvock/indices/star_hg38_strict
+indices: /oak/stanford/groups/akundaje/isvock/indices/star_GRCh38_v50
 
 
 # Strandedness

@@ -40,8 +40,8 @@ control_samples: []
   # Set to True or False, no double quotes
 PE: True
 
-genome: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38_ercc92_dm.fa"
-annotation: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/hg38_Strict_ERCC92_dm.gtf"
+genome: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/GRCh38.no_alt_ERCC92_dm6.fa"
+annotation: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/gencode.v50.basic.nrseq_strict_ERCC92_dm6.gtf"
 
 # Which aligner to use?
   # Options are:
@@ -62,7 +62,7 @@ aligner: "star"
   # If you aren't providing this, directory must not exist at the time
   # you launch the pipeline with `snakemake ...`, or else Snakemake won't
   # know to create it.
-indices: /oak/stanford/groups/akundaje/isvock/indices/star_hg38_strict_ercc92_dm
+indices: /oak/stanford/groups/akundaje/isvock/indices/star_GRCh38_v50_ERCC92_dm6
 
 
 # Strandedness
