@@ -1,0 +1,5 @@
+# Active SnakeVerse run pointer for brycesmith_etal_2025_i3neurons.
+# Run from this dataset folder with:
+#   snakemake --snakefile /path/to/SnakeVerse/workflow/Snakefile -d /path/to/SnakeVerse/brycesmith_etal_2025_i3neurons --configfile config/config.yaml --use-conda --cores 20
+# Or copy config/* into a SnakeVerse checkout and run `python config/bin/ngsflow.py validate`.
+run_config: config/runs/brycesmith_etal_2025_i3neurons.yaml

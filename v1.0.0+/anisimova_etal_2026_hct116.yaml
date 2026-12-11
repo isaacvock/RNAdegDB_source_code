@@ -1,0 +1,266 @@
+####### GENERAL INFORMATION ABOUT THIS CONFIG #######
+#
+# Optimized fastq2EZbakR (v1.0.0+ / v1.1.0) configuration for: anisimova_etal_2026_hct116
+# Protocol: Lexogen QuantSeq 3' mRNA-Seq FWD (non-UMI) SLAM-seq (2h 250 uM 4sU; 100 bp SE, forward) combining untreated/DMSO HCT116 controls from GSE289482 & GSE289481 (+s4U SNP calling stratified across lines)
+# Source GEO / BioProject: GSE289482 / PRJNA1223299 & GSE289481 / PRJNA1223284 (Anisimova et al. 2026, PMID 42493001)
+#
+####### PARAMETERS YOU NEED TO SET #######
+
+
+# Download fastq files from SRA? If True, you don't need to specify paths to fastq files under samples.
+# In fact, samples will go completely unused in this case
+# NOTE: check if the fastq files you are downloading are all
+# paired end or single end, and make sure to set PE accordingly
+# below.
+download_fastqs: True
+
+# List of SRA accession codes to download fastq files from
+# Only relevant if download_fastqs is True
+sra_accessions: ["SRR32328606", "SRR32328605", "SRR32328604", "SRR32328603", "SRR32331337", "SRR32331336", "SRR32331335", "SRR32331334", "SRR32331321", "SRR32331320", "SRR32331319", "SRR32331318"]
+
+
+# Providing bam files?
+# NOTE: fastq2EZbakR automatically detects BAM mode when download_fastqs is False
+# and every path under `samples` ends with `.bam` (skipping trimming, alignment, etc.).
+bam2bakr: False
+
+## Paths to data to process
+# path to directory containing fastq files if bam2bakr is False
+  # fastq files can be either gzipped or unzipped
+  # Each set of fastq files must be in a different directory
+# path to individual bam files if bam2bakr is True
+samples:
+    WT_1: data/fastq/WT_1
+    WT_2: data/fastq/WT_2
+    WT_ctl: data/fastq/WT_ctl
+    KO_1: data/fastq/KO_1
+    KO_2: data/fastq/KO_2
+    KO_ctl: data/fastq/KO_ctl
+
+
+# -s4U control sample IDs
+control_samples: []
+
+# Paired end?
+  # Set to True or False, no double quotes
+PE: False
+
+genome: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/GRCh38.no_alt.fa"
+annotation: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/gencode.v50.basic.nrseq_strict.gtf"
+
+# Which aligner to use?
+  # Options are:
+    # 1) star
+    # 2) hisat2
+    # 3) hisat3n (or "hisat-3n"; 3-nucleotide conversion-aware aligner; does not run RSEM)
+aligner: "star"
+
+
+# Path to directory containing indices
+  # Indices will be built automatically if not present
+  # I would suggest naming this "aligner"_index, though any
+  # directory path name will do (avoid results/...; the
+  # results/ directory is where the pipeline output will be created,
+  # so probably better to avoid specifying a path there that might
+  # clash with the names of one of the other automatically created
+  # directories).
+  # If you aren't providing this, directory must not exist at the time
+  # you launch the pipeline with `snakemake ...`, or else Snakemake won't
+  # know to create it.
+indices: /oak/stanford/groups/akundaje/isvock/indices/star_GRCh38_v50
+
+
+# Strandedness
+  # set to "reverse", "yes", or "no"
+  # Instead of "yes", can now use "forward" as well (both will have the same result)
+  # reverse means that read 2 represents 5' to 3' sequence of original RNA (read 1 thus represents its reverse complement)
+  # yes means that read 1 represents 5' to 3' sequence of original RNA
+  # no means unstranded
+  # Used by featureCounts, RSEM, HISAT2/HISAT-3N, mutation calling, and TEC assignment
+strandedness: "forward"
+
+
+# Features to assign reads to
+features:
+    genes: True
+    exons: True
+    tec: True
+    exonic_bins: True
+    junctions: False
+    threeputr: True
+    eej: False
+    eij: False
+
+
+####### PARAMETERS THAT TUNE ASPECTS OF PIPELINE BEHAVIOR, BUT WITH LIKELY REASONABLE DEFAULTS #######
+
+### What final output do you want pipeline to create?
+final_output:
+  cB: True
+  cUP: False
+  arrow: True
+
+
+### Types of mutations to make tracks for otherwise
+mut_tracks: "TC"
+
+
+### How much memory can the merge features and muts step use?
+max_merge_mem: "48G"
+
+
+### Track normalization parameters
+
+# Normalize sequencing tracks?
+normalize: True
+
+# String common to spike-in gene_ids in annotation gtf
+spikename: "\"\""
+
+# Only use exonic reads for normalization? If not, then all reads mapping to annotated genes will be used
+use_exons_only: True
+
+
+### Miscellaneous parameters
+
+# Skip adapter trimming?
+skip_trimming: False
+
+# Path to flattened annotation (created automatically if not present when exonic_bins == True)
+flat_annotation: "data/annotation/flat.gtf"
+
+# Minimum base quality required to call a mutation
+# NOTE: actual Phred minimum is `minqual` - 32 (minqual: 62 -> Phred >= 30).
+minqual: 62
+
+# Minimum distance (in bp) from either aligned read end required to count a base
+min_end_distance: 0
+
+# How overlapping paired-end mate calls are resolved when mates disagree ("quality_first" or "prefer_mutant")
+mut_overlap_mode: "quality_first"
+
+# Track site-specific mutational content?
+mutpos: False
+
+# Make colored sequencing tracks?
+make_tracks: True
+
+# Format for mutation-stratified sequencing tracks ("tdf", "bigwig", or "both")
+track_format: "both"
+
+# Optional IGV genome identifier written to results/tracks/bigwig/igv_session.xml
+igv_genome: "hg38"
+
+# Use RSEM to quantify transcript isoform abundances?
+run_rsem: False
+
+# Transcript Equivalence Class (TEC) assignment mode ("auto", "transcriptome", or "genome")
+tec_mode: "auto"
+tec_end_overhang: 2
+
+
+### Parameters that are only relevant if threeputr == True
+call_threeputrs: True
+only_annotated_threeputrs: True
+false_polyA_len: 7
+require_CPA_site: False
+cluster_fxn: 0.0
+extension: 0
+coverage_cutoff: 25
+bedtools_cluster_distance: 100
+
+
+####### OPTIONAL PARAMETERS FOR THE VARIOUS TOOLS AND SCRIPTS USED #######
+
+##### FEATURECOUNTS PARAMETERS #####
+fc_genes_extra: "--nonOverlap 0"
+fc_exons_extra: "--nonOverlap 0"
+fc_transcripts_extra: "-M"
+fc_exonbins_extra: "-M"
+fc_eej_extra: "-M"
+fc_eij_extra: "-M"
+
+
+##### FASTP PARAMETERS #####
+fastp_adapters: "-a AGATCGGAAGAGCACACGTCTGAACTCCAGTCA"
+fastp_parameters: "--trim_poly_g --trim_poly_x --cut_mean_quality 20 --trim_front1 12 --trim_tail1 3 --cut_front --cut_tail -l 25"
+
+
+##### FASTQC PARAMETERS #####
+fastqc_params: ""
+
+
+##### STAR PARAMETERS #####
+star_index_params: "--sjdbOverhang 149"
+star_sam_tags: ["NH", "HI", "AS", "NM", "MD", "nM"]
+star_align_params: "--outFilterMultimapNmax 1 --alignEndsType EndToEnd --outFilterMismatchNmax 999 --outFilterMismatchNoverReadLmax 0.2 --outFilterScoreMinOverLread 0.4 --outFilterMatchNminOverLread 0.4 --seedSearchStartLmax 30"
+
+
+##### MUTATIONAL ANOMALY / SNP CALLING PARAMETERS #####
+snp_min_depth: 5
+snp_min_alt: 3
+snp_min_freq: 0.25
+snp_err_rate: 0.002
+snp_p_cutoff: 1.0e-4
+
+call_snps_without_ctl: True
+snp_noctl_min_depth: 20
+snp_noctl_min_freq: 0.35
+snp_noctl_err_rate: 0.10
+snp_max_samples: 3
+snp_samples: ["SRR32328604", "SRR32331335", "SRR32331318"]
+snp_sample_strategy: "depth"
+snp_random_seed: 42
+snp_mpileup_params: ""
+
+
+##### HISAT2 PARAMETERS #####
+hisat2_index_params: ""
+hisat2_align_params: "--no-softclip"
+hisat2_index_base: ""
+
+
+##### HISAT-3N PARAMETERS #####
+hisat3n_index_params: ""
+hisat3n_repeat_index: False
+hisat3n_base_change: ""
+hisat3n_directional: True
+hisat3n_align_params: "--no-softclip"
+hisat3n_index_base: ""
+
+
+##### RSEM PARAMETERS #####
+rsem_index_params: ""
+rsem_quant_params: ""
+
+
+##### FASTERQDUMP PARAMETERS #####
+fasterq_dump_extras: "--skip-technical"
+
+
+##### SITE-SPECIFIC MUTATION CALLING PARAMETERS #####
+min_pos_coverage: 1
+max_pos_coverage: 10000000
+
+
+##### JUNCTION ANNOTATION PARAMETERS #####
+junction_annotation_params: ""
+
+
+##### MULTIQC PARAMETERS #####
+multiqc_extra: ""
+
+
+##### UMI EXTRACTION & DEDUPLICATION PARAMETERS #####
+umi_enabled: False
+umi_extract: True
+umi_extract_method: "string"
+umi_pattern: ""
+umi_pattern2: ""
+umi_3prime: False
+umi_extract_extra: ""
+umi_qname_regex: "_(?P<umi>[ACGTN]+)$"
+umi_dedup_method: "directional"
+umi_edit_distance: 1
+umi_spliced_is_unique: True
+umi_dedup_extra: ""

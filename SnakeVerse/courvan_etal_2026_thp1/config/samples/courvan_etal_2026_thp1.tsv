@@ -1,0 +1,18 @@
+# SnakeVerse NR-seq sample sheet for courvan_etal_2026_thp1 (Watchmaker Genomics RNA + Polaris rRNA Depletion TimeLapse-seq (2h 500 uM 4sU; THP-1 macrophages across Untreated, STM2457, Hypoxia, STM2457+Hypoxia; 2x150 bp PE, reverse))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR40137682	run1			Untreated_s4U_2hr	1	reverse	treated	SRR40137682	paired
+SRR40137681	run1			Untreated_s4U_2hr	2	reverse	treated	SRR40137681	paired
+SRR40137680	run1			Untreated_s4U_2hr	3	reverse	treated	SRR40137680	paired
+SRR40137679	run1			STM2457_s4U_2hr	1	reverse	treated	SRR40137679	paired
+SRR40137678	run1			STM2457_s4U_2hr	2	reverse	treated	SRR40137678	paired
+SRR40137677	run1			STM2457_s4U_2hr	3	reverse	treated	SRR40137677	paired
+SRR40137676	run1			Hypoxia_s4U_2hr	1	reverse	treated	SRR40137676	paired
+SRR40137675	run1			Hypoxia_s4U_2hr	2	reverse	treated	SRR40137675	paired
+SRR40137674	run1			Hypoxia_s4U_2hr	3	reverse	treated	SRR40137674	paired
+SRR40137673	run1			STM2457_Hypoxia_s4U_2hr	1	reverse	treated	SRR40137673	paired
+SRR40137672	run1			STM2457_Hypoxia_s4U_2hr	2	reverse	treated	SRR40137672	paired
+SRR40137671	run1			STM2457_Hypoxia_s4U_2hr	3	reverse	treated	SRR40137671	paired
+SRR40137670	run1			Untreated_unfed	1	reverse	negative_control	SRR40137670	paired
+SRR40137669	run1			STM2457_unfed	1	reverse	negative_control	SRR40137669	paired
+SRR40137668	run1			Hypoxia_unfed	1	reverse	negative_control	SRR40137668	paired
+SRR40137667	run1			STM2457_Hypoxia_unfed	1	reverse	negative_control	SRR40137667	paired

@@ -1,0 +1,22 @@
+# SnakeVerse NR-seq sample sheet for popay_etal_2026_many (Zymo-Seq RiboFree Total RNA SLAM-seq (all 20 120-min 100 uM 4sU samples across hTERT RPE-1, WTC11 cardiomyocytes, and WTC11 neurons; 2x101/2x75 bp PE, reverse; +s4U SNP calling across RPE-1 & WTC11))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR30786120	run1			RPE1_NIPBL_D7_DMSO_120min	1	reverse	treated	SRR30786120	paired
+SRR30786119	run1			RPE1_NIPBL_D7_dTAG_120min	1	reverse	treated	SRR30786119	paired
+SRR30786118	run1			RPE1_NIPBL_D7_DMSO_120min	2	reverse	treated	SRR30786118	paired
+SRR30786117	run1			RPE1_NIPBL_D7_dTAG_120min	2	reverse	treated	SRR30786117	paired
+SRR30786116	run1			RPE1_NIPBL_D7_DMSO_120min	3	reverse	treated	SRR30786116	paired
+SRR30786115	run1			RPE1_NIPBL_D7_dTAG_120min	3	reverse	treated	SRR30786115	paired
+SRR30786090	run1			RPE1_NIPBL_D7_release_DMSO_120min	1	reverse	treated	SRR30786090	paired
+SRR30786089	run1			RPE1_NIPBL_D7_release_dTAG_120min	1	reverse	treated	SRR30786089	paired
+SRR30786088	run1			RPE1_NIPBL_D7_release_DMSO_120min	2	reverse	treated	SRR30786088	paired
+SRR30786087	run1			RPE1_NIPBL_D7_release_dTAG_120min	2	reverse	treated	SRR30786087	paired
+SRR30786086	run1			RPE1_NIPBL_D7_release_DMSO_120min	3	reverse	treated	SRR30786086	paired
+SRR30786085	run1			RPE1_NIPBL_D7_release_dTAG_120min	3	reverse	treated	SRR30786085	paired
+SRR34640006	run1			WTC11_cardio_DMSO_4hr	1	reverse	treated	SRR34640006	paired
+SRR34640005	run1			WTC11_cardio_DMSO_4hr	2	reverse	treated	SRR34640005	paired
+SRR34640004	run1			WTC11_cardio_dTAG_4hr	1	reverse	treated	SRR34640004	paired
+SRR34640003	run1			WTC11_cardio_dTAG_4hr	2	reverse	treated	SRR34640003	paired
+SRR34640002	run1			WTC11_neuron_DMSO_4hr	1	reverse	treated	SRR34640002	paired
+SRR34640001	run1			WTC11_neuron_DMSO_4hr	2	reverse	treated	SRR34640001	paired
+SRR34640000	run1			WTC11_neuron_dTAG_4hr	1	reverse	treated	SRR34640000	paired
+SRR34639999	run1			WTC11_neuron_dTAG_4hr	2	reverse	treated	SRR34639999	paired

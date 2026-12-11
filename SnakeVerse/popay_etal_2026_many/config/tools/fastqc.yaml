@@ -1,0 +1,7 @@
+tool: fastqc
+version: "0.13"
+
+params:
+  quiet: false
+
+extra: ""

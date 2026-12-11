@@ -1,0 +1,14 @@
+# SnakeVerse NR-seq sample sheet for murakami_etal_2025_hela (NEBNext rRNA Depletion + NEBNext Ultra II Directional TimeLapse-seq (1.5h 500 uM 4sU; HeLa siNC vs siYTHDF1/2/3 +/- emetine; 2x101 bp PE, reverse; +s4U SNP calling on 3 deepest samples))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR33578647	run1			siNC_ctrl	1	reverse	treated	SRR33578647	paired
+SRR33578646	run1			siNC_ctrl	2	reverse	treated	SRR33578646	paired
+SRR33578645	run1			siNC_ctrl	3	reverse	treated	SRR33578645	paired
+SRR33578644	run1			siNC_emt	1	reverse	treated	SRR33578644	paired
+SRR33578643	run1			siNC_emt	2	reverse	treated	SRR33578643	paired
+SRR33578642	run1			siNC_emt	3	reverse	treated	SRR33578642	paired
+SRR33578641	run1			siDFs_ctrl	1	reverse	treated	SRR33578641	paired
+SRR33578640	run1			siDFs_ctrl	2	reverse	treated	SRR33578640	paired
+SRR33578639	run1			siDFs_ctrl	3	reverse	treated	SRR33578639	paired
+SRR33578638	run1			siDFs_emt	1	reverse	treated	SRR33578638	paired
+SRR33578637	run1			siDFs_emt	2	reverse	treated	SRR33578637	paired
+SRR33578636	run1			siDFs_emt	3	reverse	treated	SRR33578636	paired

@@ -1,0 +1,14 @@
+# SnakeVerse NR-seq sample sheet for karner_etal_2026_many (Lexogen QuantSeq 3' mRNA-Seq FWD (non-UMI) SLAM-seq (4h 100 uM 4sU; 101 bp SE, forward) across 6 breast cancer cell lines (+s4U SNP calling with 1 deepest sample per cell line))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR34333064	run1			HCC1806	1	forward	treated	SRR34333064	single
+SRR34333063	run1			HCC1806	2	forward	treated	SRR34333063	single
+SRR34333062	run1			HCC38	1	forward	treated	SRR34333062	single
+SRR34333061	run1			HCC38	2	forward	treated	SRR34333061	single
+SRR34333060	run1			MCF7	1	forward	treated	SRR34333060	single
+SRR34333059	run1			MCF7	2	forward	treated	SRR34333059	single
+SRR34333058	run1			MDA-MB-231	1	forward	treated	SRR34333058	single
+SRR34333057	run1			MDA-MB-231	2	forward	treated	SRR34333057	single
+SRR34333056	run1			MDA-MB-453	1	forward	treated	SRR34333056	single
+SRR34333055	run1			MDA-MB-453	2	forward	treated	SRR34333055	single
+SRR34333054	run1			ZR-75-1	1	forward	treated	SRR34333054	single
+SRR34333053	run1			ZR-75-1	2	forward	treated	SRR34333053	single

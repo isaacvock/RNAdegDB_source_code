@@ -1,0 +1,25 @@
+# SnakeVerse NR-seq sample sheet for brycesmith_etal_2025_i3neurons (KAPA RNA HyperPrep with RiboErase SLAM-seq timecourse (0, 1, 4, 8, 12, 24h 4sU; WTC11 iPSC-derived i3Neurons Ctrl vs TDP-43 KD; 2x250 bp PE, reverse))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR33475864	run1			control_0hr_4sU	1	reverse	negative_control	SRR33475864	paired
+SRR33475863	run1			control_1hr_4sU	1	reverse	treated	SRR33475863	paired
+SRR33475852	run1			control_4hr_4sU	1	reverse	treated	SRR33475852	paired
+SRR33475848	run1			control_8hr_4sU	1	reverse	treated	SRR33475848	paired
+SRR33475847	run1			control_12hr_4sU	1	reverse	treated	SRR33475847	paired
+SRR33475846	run1			control_24hr_4sU	1	reverse	treated	SRR33475846	paired
+SRR33475845	run1			TDP43_KD_0hr_4sU	1	reverse	negative_control	SRR33475845	paired
+SRR33475844	run1			TDP43_KD_1hr_4sU	1	reverse	treated	SRR33475844	paired
+SRR33475843	run1			TDP43_KD_4hr_4sU	1	reverse	treated	SRR33475843	paired
+SRR33475842	run1			TDP43_KD_8hr_4sU	1	reverse	treated	SRR33475842	paired
+SRR33475862	run1			TDP43_KD_12hr_4sU	1	reverse	treated	SRR33475862	paired
+SRR33475861	run1			TDP43_KD_24hr_4sU	1	reverse	treated	SRR33475861	paired
+SRR33475860	run1			control_0hr_4sU	2	reverse	negative_control	SRR33475860	paired
+SRR33475859	run1			control_1hr_4sU	2	reverse	treated	SRR33475859	paired
+SRR33475858	run1			control_8hr_4sU	2	reverse	treated	SRR33475858	paired
+SRR33475857	run1			control_12hr_4sU	2	reverse	treated	SRR33475857	paired
+SRR33475856	run1			control_24hr_4sU	2	reverse	treated	SRR33475856	paired
+SRR33475855	run1			TDP43_KD_0hr_4sU	2	reverse	negative_control	SRR33475855	paired
+SRR33475854	run1			TDP43_KD_1hr_4sU	2	reverse	treated	SRR33475854	paired
+SRR33475853	run1			TDP43_KD_4hr_4sU	2	reverse	treated	SRR33475853	paired
+SRR33475851	run1			TDP43_KD_8hr_4sU	2	reverse	treated	SRR33475851	paired
+SRR33475850	run1			TDP43_KD_12hr_4sU	2	reverse	treated	SRR33475850	paired
+SRR33475849	run1			TDP43_KD_24hr_4sU	2	reverse	treated	SRR33475849	paired

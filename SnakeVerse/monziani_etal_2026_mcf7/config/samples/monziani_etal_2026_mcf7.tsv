@@ -1,0 +1,14 @@
+# SnakeVerse NR-seq sample sheet for monziani_etal_2026_mcf7 (rRNA-depleted NEBNext Ultra II Directional whole-cell SLAM-seq (0, 4, 8, 24h 500 uM 4sU; MCF-7 control GapmeR arm only; 2x126-151 bp PE, reverse))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR32757589	run1			control_GapmeR_SLAM_0h	1	reverse	negative_control	SRR32757589	paired
+SRR32757588	run1			control_GapmeR_SLAM_0h	2	reverse	negative_control	SRR32757588	paired
+SRR32757587	run1			control_GapmeR_SLAM_0h	3	reverse	negative_control	SRR32757587	paired
+SRR32757562	run1			control_GapmeR_SLAM_4h	1	reverse	treated	SRR32757562	paired
+SRR32757561	run1			control_GapmeR_SLAM_4h	2	reverse	treated	SRR32757561	paired
+SRR32757560	run1			control_GapmeR_SLAM_4h	3	reverse	treated	SRR32757560	paired
+SRR32757559	run1			control_GapmeR_SLAM_8h	1	reverse	treated	SRR32757559	paired
+SRR32757558	run1			control_GapmeR_SLAM_8h	2	reverse	treated	SRR32757558	paired
+SRR32757557	run1			control_GapmeR_SLAM_8h	3	reverse	treated	SRR32757557	paired
+SRR32757556	run1			control_GapmeR_SLAM_24h	1	reverse	treated	SRR32757556	paired
+SRR32757555	run1			control_GapmeR_SLAM_24h	2	reverse	treated	SRR32757555	paired
+SRR32757612	run1			control_GapmeR_SLAM_24h	3	reverse	treated	SRR32757612	paired

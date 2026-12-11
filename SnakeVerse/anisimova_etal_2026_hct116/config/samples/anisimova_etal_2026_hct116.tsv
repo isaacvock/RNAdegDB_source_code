@@ -1,0 +1,14 @@
+# SnakeVerse NR-seq sample sheet for anisimova_etal_2026_hct116 (Lexogen QuantSeq 3' mRNA-Seq FWD (non-UMI) SLAM-seq (2h 250 uM 4sU; 100 bp SE, forward) combining untreated/DMSO HCT116 controls from GSE289482 & GSE289481 (+s4U SNP calling stratified across lines))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR32328606	run1			HCT116_siControl_DMSO	1	forward	treated	SRR32328606	single
+SRR32328605	run1			HCT116_siControl_DMSO	2	forward	treated	SRR32328605	single
+SRR32328604	run1			HCT116_siControl_DMSO	3	forward	treated	SRR32328604	single
+SRR32328603	run1			HCT116_siControl_DMSO	4	forward	treated	SRR32328603	single
+SRR32331337	run1			HCT116_tetON_OsTIR1_DMSO	1	forward	treated	SRR32331337	single
+SRR32331336	run1			HCT116_tetON_OsTIR1_DMSO	2	forward	treated	SRR32331336	single
+SRR32331335	run1			HCT116_tetON_OsTIR1_DMSO	3	forward	treated	SRR32331335	single
+SRR32331334	run1			HCT116_tetON_OsTIR1_DMSO	4	forward	treated	SRR32331334	single
+SRR32331321	run1			HCT116_mAID_IGF2BP3_DMSO	1	forward	treated	SRR32331321	single
+SRR32331320	run1			HCT116_mAID_IGF2BP3_DMSO	2	forward	treated	SRR32331320	single
+SRR32331319	run1			HCT116_mAID_IGF2BP3_DMSO	3	forward	treated	SRR32331319	single
+SRR32331318	run1			HCT116_mAID_IGF2BP3_DMSO	4	forward	treated	SRR32331318	single

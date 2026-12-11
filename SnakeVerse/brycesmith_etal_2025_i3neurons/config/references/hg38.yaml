@@ -1,0 +1,16 @@
+# Reference configuration (hg38) for brycesmith_etal_2025_i3neurons.
+reference:
+  name: hg38
+  genome_build: hg38
+  fasta: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/GRCh38.no_alt.fa"
+  gtf: "/oak/stanford/groups/akundaje/isvock/genomes/Hsap/gencode.v50.basic.nrseq_strict.gtf"
+  chrom_sizes:
+  blacklist:
+  tss_bed:
+  indexes:
+    bowtie2:
+    star: "/oak/stanford/groups/akundaje/isvock/indices/star_GRCh38_v50"
+    bwa_mem2:
+    hisat3n:
+  effective_genome_size: 2913022398
+  macs3_genome_size: hs

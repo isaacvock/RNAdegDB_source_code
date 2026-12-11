@@ -1,0 +1,10 @@
+# SnakeVerse NR-seq sample sheet for mabin_etal_2025_hek293t (Thermostable RNase H rRNA depletion + NEBNext Ultra II Directional TimeLapse-seq (2h 100 uM 4sU, DMSO & 1 uM SMG1i; 2x151 bp PE, reverse; excludes 2 PacBio Iso-seq runs))
+sample_id	unit_id	fastq_1	fastq_2	condition	replicate	strandedness	library_type	sra_id	sra_layout
+SRR32329133	run1			DMSO_TLseq	1	reverse	treated	SRR32329133	paired
+SRR32329132	run1			DMSO_TLseq	2	reverse	treated	SRR32329132	paired
+SRR32329131	run1			DMSO_TLseq	3	reverse	treated	SRR32329131	paired
+SRR32329130	run1			DMSO_unlabeled	1	reverse	negative_control	SRR32329130	paired
+SRR32329129	run1			SMG1i_TLseq	1	reverse	treated	SRR32329129	paired
+SRR32329128	run1			SMG1i_TLseq	2	reverse	treated	SRR32329128	paired
+SRR32329127	run1			SMG1i_TLseq	3	reverse	treated	SRR32329127	paired
+SRR32329126	run1			SMG1i_unlabeled	1	reverse	negative_control	SRR32329126	paired
