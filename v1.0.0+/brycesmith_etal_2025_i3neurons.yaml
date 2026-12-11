@@ -1,7 +1,7 @@
 ####### GENERAL INFORMATION ABOUT THIS CONFIG #######
 #
 # Optimized fastq2EZbakR (v1.0.0+ / v1.1.0) configuration for: brycesmith_etal_2025_i3neurons
-# Protocol: KAPA RNA HyperPrep with RiboErase SLAM-seq timecourse (0, 1, 4, 8, 12, 24h 4sU; WTC11 iPSC-derived i3Neurons Ctrl vs TDP-43 KD; 2x250 bp PE, reverse)
+# Protocol: KAPA RNA HyperPrep with RiboErase SLAM-seq timecourse (0, 1, 4, 8, 12, 24h 4sU; WTC11 iPSC-derived i3Neurons Ctrl vs TDP-43 KD; 2x250 bp PE, forward in deposited SRA FASTQs)
 # Source GEO / BioProject: GSE296716 / PRJNA1256902 (Bryce-Smith et al. 2025, PMID 41120751)
 #
 ####### PARAMETERS YOU NEED TO SET #######
@@ -77,7 +77,7 @@ indices: /oak/stanford/groups/akundaje/isvock/indices/star_GRCh38_v50
   # yes means that read 1 represents 5' to 3' sequence of original RNA
   # no means unstranded
   # Used by featureCounts, RSEM, HISAT2/HISAT-3N, mutation calling, and TEC assignment
-strandedness: "reverse"
+strandedness: "forward"
 
 
 # Features to assign reads to

@@ -1,5 +1,5 @@
 # Optimized SnakeVerse NR-seq run configuration for brycesmith_etal_2025_i3neurons.
-# Protocol: KAPA RNA HyperPrep with RiboErase SLAM-seq timecourse (0, 1, 4, 8, 12, 24h 4sU; WTC11 iPSC-derived i3Neurons Ctrl vs TDP-43 KD; 2x250 bp PE, reverse)
+# Protocol: KAPA RNA HyperPrep with RiboErase SLAM-seq timecourse (0, 1, 4, 8, 12, 24h 4sU; WTC11 iPSC-derived i3Neurons Ctrl vs TDP-43 KD; 2x250 bp PE, forward in deposited SRA FASTQs)
 # Source GEO / BioProject: GSE296716 / PRJNA1256902 (Bryce-Smith et al. 2025, PMID 41120751)
 schema_version: 2
 
