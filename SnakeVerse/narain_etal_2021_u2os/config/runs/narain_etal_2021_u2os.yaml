@@ -123,8 +123,8 @@ modules:
     features:
       genes: true
       exons: true
-      tec: true
-      exonic_bins: true
+      tec: false
+      exonic_bins: false
       junctions: false
       three_prime_utr: true
       transcripts: false

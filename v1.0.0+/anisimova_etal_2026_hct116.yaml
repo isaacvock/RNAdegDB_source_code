@@ -84,8 +84,8 @@ strandedness: "forward"
 features:
     genes: True
     exons: True
-    tec: True
-    exonic_bins: True
+    tec: False
+    exonic_bins: False
     junctions: False
     threeputr: True
     eej: False
